@@ -6,8 +6,18 @@ to be retrained with the same cadence, necessitating an end-to-end pipeline that
 
 In this project you will build such a pipeline.
 
+## Project Links
+
+- **Public W&B Project (`nyc_airbnb`):** https://wandb.ai/alok-proc/nyc_airbnb
+- **Repository Platform:** GitHub
+- **Repository URL:** https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices
+- **Pipeline Releases:**
+  - `1.0.0`: https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices/releases/tag/1.0.0
+  - `1.0.1`: https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices/releases/tag/1.0.1
+
 ## Table of contents
 
+- [Project Links](#project-links)
 - [Introduction](#build-an-ML-Pipeline-for-Short-Term-Rental-Prices-in-NYC)
 - [Preliminary steps](#preliminary-steps)
   * [Choose where to work](#choose-where-to-work)
@@ -634,9 +644,9 @@ you have trained your new model on the new data.
 
 Replace these fields in your copy of this README with your own links and platform choice:
 
-- **W&B project:** `https://wandb.ai/alok-proc/nyc_airbnb`
-- **Source repository platform:** `GitHub`
-- **Source repository:** `https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices`
+- **W&B project:** https://wandb.ai/alok-proc/nyc_airbnb
+- **Source repository platform:** GitHub
+- **Source repository:** https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices
 
 Submit the same information in **Submission Details**:
 
