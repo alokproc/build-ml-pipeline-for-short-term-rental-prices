@@ -8,7 +8,7 @@ In this project you will build such a pipeline.
 
 ## Project Links
 
-- **Public W&B Project (`nyc_airbnb`):** https://wandb.ai/alok-proc/nyc_airbnb
+- **Public W&B Project (`nyc_airbnb`):** https://wandb.ai/alok-proc/nyc_airbnb (direct UI: https://forge.coreweave.com/wandb/alok-proc/nyc_airbnb/overview)
 - **Repository Platform:** GitHub
 - **Repository URL:** https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices
 - **Pipeline Releases:**
@@ -644,7 +644,7 @@ you have trained your new model on the new data.
 
 Replace these fields in your copy of this README with your own links and platform choice:
 
-- **W&B project:** https://wandb.ai/alok-proc/nyc_airbnb
+- **W&B project:** https://wandb.ai/alok-proc/nyc_airbnb (direct UI: https://forge.coreweave.com/wandb/alok-proc/nyc_airbnb/overview)
 - **Source repository platform:** GitHub
 - **Source repository:** https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices
 
