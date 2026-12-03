@@ -29,6 +29,10 @@ def go(args):
     logger.info("Converting last_review column to datetime")
     df["last_review"] = pd.to_datetime(df["last_review"])
 
+    logger.info("Filtering rows to NYC geographic boundaries")
+    idx = df["longitude"].between(-74.25, -73.50) & df["latitude"].between(40.5, 41.2)
+    df = df[idx].copy()
+
     output_csv = "clean_sample.csv"
     logger.info(f"Saving cleaned dataset ({len(df)} rows) to {output_csv}")
     df.to_csv(output_csv, index=False)
