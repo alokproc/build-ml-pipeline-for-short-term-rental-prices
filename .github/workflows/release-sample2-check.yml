@@ -1,0 +1,43 @@
+name: Release sample2.csv Pipeline Check
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: "Pipeline release tag to execute on sample2.csv"
+        required: true
+        default: "1.0.1"
+        type: choice
+        options:
+          - "1.0.0"
+          - "1.0.1"
+
+run-name: "Release ${{ inputs.release_version }} on sample2.csv"
+
+jobs:
+  run-release-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Miniforge and nyc_airbnb_dev environment
+        uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-variant: Miniforge3
+          miniforge-version: latest
+          activate-environment: nyc_airbnb_dev
+          environment-file: environment.yml
+          auto-update-conda: false
+
+      - name: Link W&B and run released pipeline on sample2.csv
+        shell: bash -el {0}
+        env:
+          WANDB_API_KEY: ${{ secrets.WANDB_API_KEY }}
+        run: |
+          wandb login --relogin "$WANDB_API_KEY"
+          mlflow run https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices \
+            -v "${{ inputs.release_version }}" \
+            --env-manager=conda \
+            -P hydra_options="etl.sample=sample2.csv"
