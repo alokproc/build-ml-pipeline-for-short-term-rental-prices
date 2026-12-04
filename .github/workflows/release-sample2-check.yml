@@ -31,12 +31,11 @@ jobs:
           environment-file: environment.yml
           auto-update-conda: false
 
-      - name: Link W&B and run released pipeline on sample2.csv
+      - name: Run released pipeline on sample2.csv with W&B
         shell: bash -el {0}
         env:
           WANDB_API_KEY: ${{ secrets.WANDB_API_KEY }}
         run: |
-          wandb login --relogin "$WANDB_API_KEY"
           mlflow run https://github.com/alokproc/build-ml-pipeline-for-short-term-rental-prices \
             -v "${{ inputs.release_version }}" \
             --env-manager=conda \
